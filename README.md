@@ -1,6 +1,6 @@
 # SciRIC Control Panel
 
-SciRIC Control Panel 0.1.2 Open Beta provides a SwiftUI interface for the
+SciRIC Control Panel 0.1.3 Open Beta provides a SwiftUI interface for the
 26-capability SciRIC Unified Core public edition. It includes local setup,
 module management, CRO and CEE controls, update and restore controls,
 diagnostics, and preferences. The application has its own bundle identity
@@ -10,11 +10,11 @@ and uses the dedicated Open Beta state and Codex profile.
 
 Use macOS 14 or later, Xcode Command Line Tools, Python 3.14, Node.js and npm,
 FFmpeg and FFprobe, and native Codex. LibreOffice and Poppler support APS
-rendering. Obtain SciRIC Core 0.1.8 from its release and verify its SHA-256.
+rendering. Obtain SciRIC Core 0.1.9 from its release and verify its SHA-256.
 From the extracted Panel source:
 
 ```sh
-./scripts/build-app.sh /absolute/path/SciRIC-Core-0.1.8.zip ./build
+./scripts/build-app.sh /absolute/path/SciRIC-Core-0.1.9.zip ./build
 open './build/SciRIC Open Beta.app'
 ```
 

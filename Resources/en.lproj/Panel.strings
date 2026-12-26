@@ -327,7 +327,7 @@
 "update.restore.button" = "Restore…";
 "update.restore.unavailable" = "Saved choices are unavailable for restoration";
 "update.restore.new" = "Create a new backup to save valid choices.";
-"update.restore.support" = "Restoring module choices supports Free Core v0.1.8.";
+"update.restore.support" = "Restoring module choices supports Free Core v0.1.9.";
 "update.previous" = "Previous Core release";
 "update.previous.none" = "No previous release.";
 "update.previous.restore" = "Roll Back…";

@@ -1,10 +1,10 @@
 #!/bin/bash
 set -euo pipefail
 base="$(cd "$(dirname "$0")/.." && pwd -P)"
-archive="${1:?Pass the SciRIC Core 0.1.8 release ZIP}"
+archive="${1:?Pass the SciRIC Core 0.1.9 release ZIP}"
 output="${2:?Pass an output directory}"
 test "$(uname -m)" = arm64
-name=SciRIC-Core-0.1.8.zip
+name=SciRIC-Core-0.1.9.zip
 read -r expected filename < "$base/core-pin.sha256"
 test "$filename" = "$name"
 test "${#expected}" = 64

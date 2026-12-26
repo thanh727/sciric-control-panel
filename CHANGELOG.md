@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 — Open Beta
+
+- Pin SciRIC Unified Core 0.1.9 with verified public upstream source metadata.
+
 ## 0.1.2 — Open Beta
 
 - Matched the local SwiftUI Panel to the reproducible SciRIC Core 0.1.8 ZIP.

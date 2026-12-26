@@ -361,9 +361,10 @@ enum CoreFailure: LocalizedError, Equatable {
 }
 
 actor CoreController {
-    static let panelVersion = (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "0.1.2"
-    static let coreVersion = "0.1.8"
+    static let panelVersion = (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "0.1.3"
+    static let coreVersion = "0.1.9"
     static let coreSHA256 = PublicCoreRelease.sha256
+    private static let previousCoreSHA256 = "3394296214c94ccf12938b0dcb35ca20614548c08a6958b4eaeced759f70fc63"
     static let archiveFilename = "SciRIC-Core-\(coreVersion).zip"
     static let estimatedDiskBytes: Int64 = 1_024 * 1_024 * 1_024
 
@@ -1154,7 +1155,7 @@ extension CoreController {
     }
 
     private static func supportsGuardedMaintenance(_ release: String?) -> Bool {
-        release == coreSHA256
+        release == coreSHA256 || release == previousCoreSHA256
     }
 
     private static func supportsRoutingRestore(_ active: String?) -> Bool {

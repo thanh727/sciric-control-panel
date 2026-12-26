@@ -315,7 +315,7 @@
 "update.restore.button" = "Khôi phục…";
 "update.restore.unavailable" = "Chưa thể khôi phục lựa chọn";
 "update.restore.new" = "Tạo bản sao mới để lưu các lựa chọn hợp lệ.";
-"update.restore.support" = "Khôi phục lựa chọn trong Panel hỗ trợ Free Core v0.1.8.";
+"update.restore.support" = "Khôi phục lựa chọn trong Panel hỗ trợ Free Core v0.1.9.";
 "update.previous" = "Phiên bản Core trước";
 "update.previous.none" = "Chưa có bản trước.";
 "update.previous.restore" = "Quay về bản trước…";
